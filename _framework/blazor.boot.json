@@ -1,7 +1,7 @@
 {
   "mainAssemblyName": "TerminplanerAppWeb",
   "resources": {
-    "hash": "sha256-h/Zpw2el9THikf3tmDKi+WicXiM0GpDhmwL3MYPDI6E=",
+    "hash": "sha256-mBHK+Vhj3+nE4ZjXQC3pQxdMHuqVHX6+Md+Ub6nRk90=",
     "jsModuleNative": {
       "dotnet.native.js": "sha256-4g0GzvOXSwZvTLca4PrWJkoeltz+V9IF/hEFDcnVros="
     },
@@ -108,7 +108,7 @@
       "System.wasm": "sha256-YSihFa+YInKtLQNBZCK8pNPmas5a97BeIhBK9Cl2Qx8=",
       "netstandard.wasm": "sha256-MjYHLQ6ee9bjPrJqe7H6COtQAW52W9HQce75ChAvnIs=",
       "System.Private.CoreLib.wasm": "sha256-/tRrMnqKCb40SFTHz7YLvgTMCJNPNi/Y8Ms3KKwM/Xw=",
-      "TerminplanerAppWeb.wasm": "sha256-l3Dt04qM9CZIqwyXGmtarRNr0fmXPYj8RXJ3KoDjpDY="
+      "TerminplanerAppWeb.wasm": "sha256-h4H0HKBo1MVvabHKKZKFFNf+3lC3Onu11aHnVDLCiUo="
     }
   },
   "cacheBootResources": true,
